@@ -1,0 +1,13 @@
+{
+  "itemGroup.mysticalmekanismreprocessing": "Example Mod Tab",
+  "block.mysticalmekanismreprocessing.example_block": "Example Block",
+  "item.mysticalmekanismreprocessing.example_item": "Example Item",
+
+  "mysticalmekanismreprocessing.configuration.title": "Mystical Mekanism Reprocessing Configs",
+  "mysticalmekanismreprocessing.configuration.section.mysticalmekanismreprocessing.common.toml": "Mystical Mekanism Reprocessing Configs",
+  "mysticalmekanismreprocessing.configuration.section.mysticalmekanismreprocessing.common.toml.title": "Mystical Mekanism Reprocessing Configs",
+  "mysticalmekanismreprocessing.configuration.items": "Item List",
+  "mysticalmekanismreprocessing.configuration.logDirtBlock": "Log Dirt Block",
+  "mysticalmekanismreprocessing.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mysticalmekanismreprocessing.configuration.magicNumber": "Magic Number"
+}
