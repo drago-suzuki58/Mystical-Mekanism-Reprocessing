@@ -1,6 +1,8 @@
 # Mystical Mekanism Reprocessing
 
-[日本語](README.ja.md) | Englis
+![](image.png)
+
+[日本語](README.ja.md) | English
 
 ## Overview
 

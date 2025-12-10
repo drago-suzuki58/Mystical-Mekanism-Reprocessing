@@ -1,5 +1,7 @@
 # Mystical Mekanism Reprocessing
 
+![](image.png)
+
 [English](README.md) | 日本語
 
 ## 概要
